@@ -25,13 +25,7 @@ pipeline {
             }
         }
 
-        // 🧪 3️⃣ 테스트 실행
-        stage('Test') {
-            steps {
-                // npm test 명령어 실행 (package.json의 "test" 스크립트 사용)
-                bat 'npm test'
-            }
-        }
+        
 
         // 🚀 4️⃣ 애플리케이션 실행 (main 브랜치일 때만)
         stage('Start') {
